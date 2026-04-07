@@ -20,16 +20,12 @@ function App() {
 
   return (
     <section className="flex flex-col h-screen w-full overflow-hidden bg-white">
-      {/* Mobile sidebar overlay */}
-      {sidebarOpen && (
-        <div
-          className="md:hidden fixed inset-0 z-[100] bg-black/50"
-          onClick={toggleSidebar}
-        />
-      )}
+      {/* Mobile sidebar overlay — full screen on top */}
       <div
-        className={`md:hidden fixed top-0 left-0 h-full w-[280px] z-[101] transition-transform duration-300 ease-in-out ${
-          sidebarOpen ? "translate-x-0" : "-translate-x-full"
+        className={`md:hidden fixed inset-0 z-[9999] transition-all duration-300 ease-in-out ${
+          sidebarOpen
+            ? "opacity-100 pointer-events-auto"
+            : "opacity-0 pointer-events-none"
         }`}
       >
         <Sidebar mobile onClose={toggleSidebar} />

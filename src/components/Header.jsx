@@ -73,7 +73,7 @@ const Header = memo(function Header() {
 
         {/* Light blue XP box — pulled up into the blue curve with negative margin */}
         <div className="-mt-24 relative z-[1000] px-0">
-          <div className="pt-4 pb-2 px-6 w-full bg-[radial-gradient(circle,_white,_#dcf0fe,_#b9e2fc)] rounded-b-[30px] rounded-t-[20px]">
+          <div className="pt-6 pb-4 px-6 w-full bg-[radial-gradient(circle,_white,_#dcf0fe,_#b9e2fc)] rounded-b-[30px] rounded-t-[20px]">
             <div className="w-full shadow-xl h-10 bg-white/30 rounded-full p-1 relative flex items-center">
               <div
                 className="h-full bg-[#FCC063]/90 progress-striped rounded-full relative transition-[width] duration-1000 ease-out"
